@@ -1,19 +1,526 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-24T17:16:02Z",
+  "collectedAt": "2026-12-25T17:14:29Z",
   "articles": [
     {
-      "id": "af3ec953d0639f08",
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
-      "publishedAt": "2026-12-24T17:00:29Z",
+      "id": "2041cfe71c8b1fa6",
+      "title": "Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power",
+      "url": "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power",
+      "publishedAt": "2026-12-25T16:45:03Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "cdcdf21b346b040c",
+      "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+      "url": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa",
+      "publishedAt": "2026-12-25T16:41:33Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "750cd354413a784b",
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+      "publishedAt": "2026-12-25T16:09:27Z",
       "sourceId": "aljazeera",
       "source": "Al Jazeera",
       "sourceUrl": "https://www.aljazeera.com/",
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "0dc813061349bfcb",
+      "title": "Steinmeier: German democracy 'stronger than some believe'",
+      "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059",
+      "publishedAt": "2026-12-25T15:42:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "c52812b9484450d5",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+      "publishedAt": "2026-12-25T15:10:00Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "f18d16f567106fb1",
+      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+      "publishedAt": "2026-12-25T15:02:20Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "Business",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "53663582504b363c",
+      "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+      "publishedAt": "2026-12-25T14:57:39Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "f142da040e8d3db2",
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+      "publishedAt": "2026-12-25T14:29:32Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "876fa8781d5957e3",
+      "title": "Finland downed suspected Russian cruise missile, Stubb says",
+      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962",
+      "publishedAt": "2026-12-25T13:45:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "81d6a48096ac640d",
+      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739",
+      "publishedAt": "2026-12-25T13:34:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "c5fefcd5a144beb9",
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+      "publishedAt": "2026-12-25T13:23:27Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "916c1e202644dc5e",
+      "title": "Iran: Victims without justice one year after protests",
+      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+      "publishedAt": "2026-12-25T13:20:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "c1a86357378230d5",
+      "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+      "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623",
+      "publishedAt": "2026-12-25T12:30:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "b7109aef09426246",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "publishedAt": "2026-12-25T12:21:37Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "33a0935928a220fe",
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+      "publishedAt": "2026-12-25T11:32:57Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "8f874f8d5e295d49",
+      "title": "Sydney records coldest Christmas in 14 years",
+      "url": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177",
+      "publishedAt": "2026-12-25T11:05:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "c5ca58721e913873",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "publishedAt": "2026-12-25T10:56:42Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "0c1f993b42f747e9",
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+      "publishedAt": "2026-12-25T10:48:41Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "28638dcb27dcbdaf",
+      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
+      "publishedAt": "2026-12-25T10:37:24Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "986f8c5570c97659",
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+      "publishedAt": "2026-12-25T10:04:12Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "8df139e138551d28",
+      "title": "How 'love thy neighbor' became a political rallying cry",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+      "publishedAt": "2026-12-25T10:00:00Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "946a344bcc8c3dbe",
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+      "publishedAt": "2026-12-25T09:54:06Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "9d38f29053405769",
+      "title": "California encourages Colorado River states to follow its lead",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "publishedAt": "2026-12-25T05:01:00Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "40e161d5ab085a4e",
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716",
+      "publishedAt": "2026-12-25T04:29:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "9ea2bc1b808bc485",
+      "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+      "publishedAt": "2026-12-25T00:37:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "de02c229e247010f",
+      "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+      "publishedAt": "2026-12-24T23:55:22Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "7eb3b62c98d39a00",
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+      "publishedAt": "2026-12-24T23:50:41Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "f627d8d6b8f07d14",
+      "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+      "url": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
+      "publishedAt": "2026-12-24T23:45:20Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "2307349eedb482bf",
+      "title": "Federal hemp THC ban puts popular products and businesses at risk",
+      "url": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+      "publishedAt": "2026-12-24T23:40:51Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "9f8b879648e29bbc",
+      "title": "Spotted lanternfly honey stirs up strong reactions",
+      "url": "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions",
+      "publishedAt": "2026-12-24T23:30:03Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "3d45f3c11fa86af2",
+      "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+      "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+      "publishedAt": "2026-12-24T22:00:47Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "399758a81a842171",
+      "title": "Storms spark US holiday travel chaos",
+      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
+      "publishedAt": "2026-12-24T21:31:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "f361be3d2753d044",
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "publishedAt": "2026-12-24T21:27:24Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "8289c125fa57de90",
+      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+      "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+      "publishedAt": "2026-12-24T21:14:30Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "03d0ef558e8e466f",
+      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated",
+      "url": "https://www.pbs.org/newshour/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated",
+      "publishedAt": "2026-12-24T21:04:50Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "70f2ce78fa2394e2",
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "publishedAt": "2026-12-24T19:51:30Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "db27a34b7d21fe4f",
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "publishedAt": "2026-12-24T19:39:49Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "34b22b25c83ab06b",
+      "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+      "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+      "publishedAt": "2026-12-24T19:21:07Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "cd6f004cbc8e297b",
+      "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+      "publishedAt": "2026-12-24T18:23:43Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "b1d8eef9fb9d13b2",
+      "title": "Thousands gather for Christmas in Bethlehem",
+      "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+      "publishedAt": "2026-12-24T17:14:05Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "b52dc5e7fc009627",
@@ -26,20 +533,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "cc3b3d92ff77cfe4",
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-      "publishedAt": "2026-12-24T16:04:11Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "8a35d851d8ed15f8",
@@ -52,7 +546,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "383940ae562f62e4",
@@ -65,72 +559,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "27b83928496c4db1",
-      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
-      "publishedAt": "2026-12-24T15:00:34Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "319263160f178b3e",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "publishedAt": "2026-12-24T14:40:34Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "2eda0e6ff73d80c1",
-      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
-      "publishedAt": "2026-12-24T13:35:54Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "8b055ebbeda15f83",
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know",
-      "publishedAt": "2026-12-24T13:00:19Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "1aa62e0545583cd3",
-      "title": "How advertising and commerce shaped Christmas traditions",
-      "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions",
-      "publishedAt": "2026-12-24T12:58:09Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "0a71b15997cc848d",
@@ -143,7 +572,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "c0008d6e47bdf273",
@@ -156,7 +585,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "9dd7520b3d1cb3a1",
@@ -169,59 +598,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "02905e0e40ce09d6",
-      "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
-      "publishedAt": "2026-12-24T11:43:44Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "c236d288fe96209a",
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "publishedAt": "2026-12-24T11:30:18Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "ab9451a121e3b12e",
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "publishedAt": "2026-12-24T11:13:06Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "1e7060d4fc21b5c3",
-      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
-      "publishedAt": "2026-12-24T10:46:42Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "b133162bebc9062b",
@@ -234,345 +611,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "1b78428c69923011",
-      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "publishedAt": "2026-12-24T10:01:00Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "72dc14b8450cf07a",
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "ff078c6973e85772",
-      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "dfa0ce20a0e9c7d6",
-      "title": "US, China extend trade truce by six months amid AI chip tensions",
-      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366",
-      "publishedAt": "2026-12-24T03:37:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "f36eb2f74b0f84b6",
-      "title": "Catherine Pollard sworn in as UN's first female interim leader",
-      "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283",
-      "publishedAt": "2026-12-24T00:11:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "eb19d556d8d92163",
-      "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-      "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-      "publishedAt": "2026-12-23T23:50:00Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "8259ede30d471ab9",
-      "title": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-pakistan-launches-deadly-airstrikes-on-afghanistan",
-      "publishedAt": "2026-12-23T23:45:46Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "92db391f9d78355f",
-      "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
-      "url": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
-      "publishedAt": "2026-12-23T23:40:03Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "90746ea8e433e5d3",
-      "title": "Rep.-elect calls on Trump administration to unfreeze Minnesota disaster aid",
-      "url": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid",
-      "publishedAt": "2026-12-23T23:35:19Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "180e23ac0eb13564",
-      "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
-      "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
-      "publishedAt": "2026-12-23T23:30:32Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "Technology",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "53cf482aef61f411",
-      "title": "How elections around the globe in 2026 brought shifts in power",
-      "url": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
-      "publishedAt": "2026-12-23T23:25:45Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "b29f3e5c3a6652fe",
-      "title": "Remembering Clint Eastwood and his legacy in American cinema",
-      "url": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema",
-      "publishedAt": "2026-12-23T23:20:33Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "8744d0983bfab767",
-      "title": "Russ Levenson and Sam Waterston join Amna Nawaz on 'Settle In'",
-      "url": "https://www.pbs.org/newshour/show/russ-levenson-and-sam-waterston-join-amna-nawaz-on-settle-in",
-      "publishedAt": "2026-12-23T23:15:36Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "0dc813061349bfcb",
-      "title": "Steinmeier: German democracy 'stronger than some believe'",
-      "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059",
-      "publishedAt": "2026-12-23T23:04:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "ef136829e64b3476",
-      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-      "publishedAt": "2026-12-23T22:24:08Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "dbbfb8052b423b81",
-      "title": "Bullying drove these families to homeschooling. Leaving public school came at a cost",
-      "url": "https://www.pbs.org/newshour/education/bullying-drove-these-families-to-homeschooling-leaving-public-school-came-at-a-cost",
-      "publishedAt": "2026-12-23T22:12:11Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "0d63290a428821fb",
-      "title": "AI can help manage your finances. Banks have concerns",
-      "url": "https://www.pbs.org/newshour/economy/ai-can-help-manage-your-finances-banks-have-concerns",
-      "publishedAt": "2026-12-23T21:23:00Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "Business",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "6c7f851d6398335a",
-      "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
-      "url": "https://www.pbs.org/newshour/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression",
-      "publishedAt": "2026-12-23T20:54:59Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "7afa4d40448f9868",
-      "title": "El Nino fueled mudslides kill dozens in Peru",
-      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829",
-      "publishedAt": "2026-12-23T20:33:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "a79ac44ef2441b99",
-      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-      "publishedAt": "2026-12-23T19:46:43Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "5926c1558eaf6061",
-      "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
-      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push",
-      "publishedAt": "2026-12-23T19:36:15Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "88ff1dd0df9d5556",
-      "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-      "url": "https://www.pbs.org/newshour/world/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
-      "publishedAt": "2026-12-23T18:57:13Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "e614cd6ba366ea98",
-      "title": "Spain to boycott Eurovision for second year in a row",
-      "url": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942",
-      "publishedAt": "2026-12-23T17:27:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "cca5290315e0fbaf",
-      "title": "Myanmar military announces Christmas ceasefire",
-      "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164",
-      "publishedAt": "2026-12-23T15:46:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "57a0ec8ea20f9889",
-      "title": "Pakistan's mineral ambitions hampered by division, violence",
-      "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877",
-      "publishedAt": "2026-12-23T14:15:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "065b4a7d3c63b647",
-      "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510",
-      "publishedAt": "2026-12-23T13:41:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "f514415ab3dc19df",
@@ -585,7 +624,7 @@
       "topic": "Business",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "633eba980bef5d8f",
@@ -598,7 +637,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "b4cd195f2183a050",
@@ -611,7 +650,7 @@
       "topic": "Science",
       "kind": "Agency release",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "32735b7ec05b5da9",
@@ -624,7 +663,7 @@
       "topic": "Science",
       "kind": "Agency release",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "fcb0522db7960da8",
@@ -637,7 +676,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "8e794b3c946a1163",
@@ -650,7 +689,20 @@
       "topic": "Science",
       "kind": "Agency release",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
+    },
+    {
+      "id": "1818549c61e8529f",
+      "title": "Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'",
+      "url": "https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164",
+      "publishedAt": "2026-12-22T18:17:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "9a9831345425cddd",
@@ -663,20 +715,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "366b8d12c8fc4a7f",
-      "title": "Many times, many ways: How Berlin says 'Merry Christmas'",
-      "url": "https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164",
-      "publishedAt": "2026-12-22T09:17:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "3dc03c9b47ddb041",
@@ -689,7 +728,7 @@
       "topic": "Business",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "74775371bbd92ef7",
@@ -702,7 +741,7 @@
       "topic": "Business",
       "kind": "Agency release",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "42991a961b17d0ce",
@@ -715,7 +754,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "240d7d87aefa1869",
@@ -728,7 +767,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "39571ccc71e03a1e",
@@ -741,7 +780,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "b00c401da921691a",
@@ -754,7 +793,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "d31573ef8dba7e57",
@@ -767,7 +806,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "2e9d35a5e6c024b0",
@@ -780,7 +819,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "17b566f559aa31a3",
@@ -793,7 +832,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "f99b70a862b06712",
@@ -806,7 +845,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "72a39810b69c67e4",
@@ -819,7 +858,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     },
     {
       "id": "e0ec0ac7d94473c6",
@@ -832,33 +871,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "525fd7c5ca150775",
-      "title": "Berlin Christmas market attack reshaped how Germany confronts terror",
-      "url": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988",
-      "publishedAt": "2026-12-18T14:59:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
-    },
-    {
-      "id": "8180dba282188de8",
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "publishedAt": "2026-12-17T20:30:00Z",
-      "sourceId": "fed",
-      "source": "Federal Reserve",
-      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
-      "topic": "Business",
-      "kind": "Agency release",
-      "access": "free",
-      "accessCheckedAt": "2026-12-24T17:16:02Z"
+      "accessCheckedAt": "2026-12-25T17:14:29Z"
     }
   ],
   "sources": [
@@ -869,9 +882,9 @@
       "kind": "Publisher report",
       "home": "https://www.npr.org/sections/news/",
       "feed": "https://feeds.npr.org/1001/rss.xml",
-      "checkedAt": "2026-12-24T17:16:02Z",
+      "checkedAt": "2026-12-25T17:14:29Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T17:16:02Z",
+      "lastSuccessAt": "2026-12-25T17:14:29Z",
       "count": 6,
       "eligibleCount": 9,
       "omittedAccessCount": 3
@@ -883,9 +896,9 @@
       "kind": "Publisher report",
       "home": "https://www.dw.com/en/top-stories/s-9097",
       "feed": "https://rss.dw.com/rdf/rss-en-all",
-      "checkedAt": "2026-12-24T17:16:02Z",
+      "checkedAt": "2026-12-25T17:14:29Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T17:16:02Z",
+      "lastSuccessAt": "2026-12-25T17:14:29Z",
       "count": 30,
       "eligibleCount": 30,
       "omittedAccessCount": 0
@@ -897,9 +910,9 @@
       "kind": "Publisher report",
       "home": "https://www.pbs.org/newshour/",
       "feed": "https://www.pbs.org/newshour/feeds/rss/headlines",
-      "checkedAt": "2026-12-24T17:16:02Z",
+      "checkedAt": "2026-12-25T17:14:29Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T17:16:02Z",
+      "lastSuccessAt": "2026-12-25T17:14:29Z",
       "count": 17,
       "eligibleCount": 17,
       "omittedAccessCount": 0
@@ -911,11 +924,11 @@
       "kind": "Publisher report",
       "home": "https://www.aljazeera.com/",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "checkedAt": "2026-12-24T17:16:02Z",
+      "checkedAt": "2026-12-25T17:14:29Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T17:16:02Z",
-      "count": 8,
-      "eligibleCount": 8,
+      "lastSuccessAt": "2026-12-25T17:14:29Z",
+      "count": 10,
+      "eligibleCount": 10,
       "omittedAccessCount": 0
     },
     {
@@ -925,7 +938,7 @@
       "kind": "Agency release",
       "home": "https://www.nasa.gov/news/",
       "feed": "https://www.nasa.gov/news-release/feed/",
-      "checkedAt": "2026-12-24T17:16:02Z",
+      "checkedAt": "2026-12-25T17:14:29Z",
       "status": "unavailable",
       "lastSuccessAt": "2026-12-23T17:16:37Z",
       "count": 3,
@@ -939,11 +952,11 @@
       "kind": "Agency release",
       "home": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
       "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "checkedAt": "2026-12-24T17:16:02Z",
+      "checkedAt": "2026-12-25T17:14:29Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T17:16:02Z",
-      "count": 2,
-      "eligibleCount": 2,
+      "lastSuccessAt": "2026-12-25T17:14:29Z",
+      "count": 1,
+      "eligibleCount": 1,
       "omittedAccessCount": 0
     }
   ]
