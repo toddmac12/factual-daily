@@ -1,45 +1,513 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2027-01-01T18:12:12Z",
+  "collectedAt": "2027-01-02T16:54:51Z",
   "articles": [
     {
-      "id": "eb2d0efa06d80071",
-      "title": "Cuba relying on China to develop drones, US intel assessment claims",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report",
-      "publishedAt": "2027-01-01T17:42:13Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "03c59fa384a80465",
-      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir",
-      "publishedAt": "2027-01-01T17:33:51Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "a268445e49e67bc1",
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "url": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains",
-      "publishedAt": "2027-01-01T17:31:26Z",
+      "id": "c2e4fc6003eb8616",
+      "title": "U.S. and Israel target Iran's leaders as Tehran's retaliation kills at least 16 across the Gulf",
+      "url": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf",
+      "publishedAt": "2027-01-02T16:32:30Z",
       "sourceId": "pbs",
       "source": "PBS News",
       "sourceUrl": "https://www.pbs.org/newshour/",
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "6490d85ead998149",
+      "title": "Venezuela's oil industry one year after Nicolas Maduro's capture",
+      "url": "https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867",
+      "publishedAt": "2027-01-02T15:52:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "Business",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "6cf25e9fdcb65fe5",
+      "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+      "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha",
+      "publishedAt": "2027-01-02T15:14:25Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "414bcdb71058405b",
+      "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference",
+      "publishedAt": "2027-01-02T14:43:40Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "b85736ecfb1ec097",
+      "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+      "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes",
+      "publishedAt": "2027-01-02T14:25:03Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "bddfa3f7490411c6",
+      "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks",
+      "publishedAt": "2027-01-02T14:03:11Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "9cf1141e08ed29bd",
+      "title": "Iranians brace for wider war as US, Israel strike",
+      "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544",
+      "publishedAt": "2027-01-02T14:03:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "317bfbfbc202fea9",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran",
+      "publishedAt": "2027-01-02T14:01:19Z",
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "fa7ad11802498dd7",
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "url": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+      "publishedAt": "2027-01-02T13:39:22Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "f7483635f5dc2a16",
+      "title": "Trump lets chip export bill become law without his signature",
+      "url": "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341",
+      "publishedAt": "2027-01-02T13:26:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "192e88199d552735",
+      "title": "Trump holds news conference on renewed attacks on Iran",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+      "publishedAt": "2027-01-02T13:06:16Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "0791e10d5bace76b",
+      "title": "Taiwan's vice president visits Austria amid China tensions",
+      "url": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913",
+      "publishedAt": "2027-01-02T10:51:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "eb8d9fcb1989c9c5",
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+      "publishedAt": "2027-01-02T10:00:00Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "a153cac06057467d",
+      "title": "Estrogen patches are having a moment — and they can be difficult to get",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+      "publishedAt": "2027-01-02T10:00:00Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "677352a84e4fc2a4",
+      "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212",
+      "publishedAt": "2027-01-02T08:52:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "df62cb051e587420",
+      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+      "publishedAt": "2027-01-02T01:13:46Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "90ed4c59c735425e",
+      "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+      "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+      "publishedAt": "2027-01-01T23:56:36Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "ab775f4d50e24041",
+      "title": "Storm system brings flooding, tornadoes to Southern California",
+      "url": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+      "publishedAt": "2027-01-01T23:55:56Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "3c5ff7bc8695fe78",
+      "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+      "publishedAt": "2027-01-01T23:50:08Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "32148a5dfc904254",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "publishedAt": "2027-01-01T23:48:46Z",
+      "sourceId": "npr",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/sections/news/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "8d10f00f4c57a517",
+      "title": "'It's a bailout,' college basketball player criticizes Protect College Sports Act",
+      "url": "https://www.pbs.org/newshour/show/its-a-bailout-college-basketball-player-criticizes-protect-college-sports-act",
+      "publishedAt": "2027-01-01T23:45:05Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "8a06e8d29fae6e53",
+      "title": "Congress gets generational makeover as new members take office",
+      "url": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office",
+      "publishedAt": "2027-01-01T23:40:29Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "b58549e500104e24",
+      "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+      "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
+      "publishedAt": "2027-01-01T23:35:02Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "c9c638fdf753f9ef",
+      "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
+      "url": "https://www.pbs.org/newshour/show/federal-panel-rushes-to-approve-projects-in-trumps-washington-makeover",
+      "publishedAt": "2027-01-01T23:30:12Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "f23ecd20177702a5",
+      "title": "Balcony solar panels offer a new way to cut utility bills",
+      "url": "https://www.pbs.org/newshour/show/balcony-solar-panels-offer-a-new-way-to-cut-utility-bills",
+      "publishedAt": "2027-01-01T23:25:52Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "13132512a7effa67",
+      "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+      "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+      "publishedAt": "2027-01-01T23:16:01Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "6fb211c1744f9156",
+      "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+      "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203",
+      "publishedAt": "2027-01-01T22:46:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "e512dc349d5f4711",
+      "title": "Severe storm washes out New Year celebrations across California",
+      "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176",
+      "publishedAt": "2027-01-01T22:38:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "f5ab5247fe7bf679",
+      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+      "url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+      "publishedAt": "2027-01-01T21:42:50Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "36f964d330c24324",
+      "title": "Newsom opts California into federal school choice program dividing Democrats",
+      "url": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
+      "publishedAt": "2027-01-01T21:33:12Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "0a6a63f2718ddbdf",
+      "title": "Cuba marks revolution anniversary amid questions over US strikes",
+      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345",
+      "publishedAt": "2027-01-01T20:48:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "3ed7820958ef9338",
+      "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+      "url": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+      "publishedAt": "2027-01-01T20:38:24Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "00851c201834fbb0",
+      "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+      "url": "https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+      "publishedAt": "2027-01-01T20:25:52Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "76cee81b0b8ad79f",
+      "title": "Where things stand as U.S.-Iran tensions rise again",
+      "url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+      "publishedAt": "2027-01-01T20:15:39Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "28e061835f7da51c",
+      "title": "Storm Eric disrupts New Year travel, cuts power across France",
+      "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519",
+      "publishedAt": "2027-01-01T20:04:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "f448e1ca4f71ef07",
+      "title": "Murder of 9-year-old Roma girl shocks Hungary",
+      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706",
+      "publishedAt": "2027-01-01T20:03:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "32a101c7259b972c",
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+      "publishedAt": "2027-01-01T19:56:35Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "6f9356074a05eff8",
+      "title": "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
+      "url": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding",
+      "publishedAt": "2027-01-01T19:20:29Z",
+      "sourceId": "pbs",
+      "source": "PBS News",
+      "sourceUrl": "https://www.pbs.org/newshour/",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
+    },
+    {
+      "id": "97e439f4ffa27f72",
+      "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+      "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302",
+      "publishedAt": "2027-01-01T18:44:00Z",
+      "sourceId": "dw",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
+      "topic": "World",
+      "kind": "Publisher report",
+      "access": "free",
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "334c7a56249922f7",
@@ -52,59 +520,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "7b1e2e7d819034f5",
-      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
-      "publishedAt": "2027-01-01T17:15:55Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "9cc5ab8153ae49dc",
-      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank",
-      "publishedAt": "2027-01-01T17:06:40Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "25b689aedafcac41",
-      "title": "Multiple people killed and injured by gunfire during New Year's celebrations",
-      "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
-      "publishedAt": "2027-01-01T16:53:34Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "debf34c55ee8b9ba",
-      "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-      "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
-      "publishedAt": "2027-01-01T16:31:27Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "ad4b172e88273e59",
@@ -117,7 +533,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "7a9469f34aedcccb",
@@ -130,98 +546,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "5ec4377cbfa4750e",
-      "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics",
-      "publishedAt": "2027-01-01T15:48:31Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "8708929e0676b9ab",
-      "title": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
-      "url": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
-      "publishedAt": "2027-01-01T15:34:26Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "44a0a64a8a0a4a45",
-      "title": "Cuba’s Castro makes first address since US attack",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack",
-      "publishedAt": "2027-01-01T15:30:23Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "7c05dbb44b5787f1",
-      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-      "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
-      "publishedAt": "2027-01-01T15:22:52Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "1bb822a91814c570",
-      "title": "Tens of thousands rally in Istanbul in support of Palestine",
-      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
-      "publishedAt": "2027-01-01T15:14:24Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "2dccdd6b66803e40",
-      "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-      "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
-      "publishedAt": "2027-01-01T15:07:11Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "3fa16d99df47bccc",
-      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
-      "publishedAt": "2027-01-01T14:47:35Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "f331ec4f01609f6e",
@@ -234,72 +559,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "63fc540797e8d3cd",
-      "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-      "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
-      "publishedAt": "2027-01-01T14:23:29Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "6b5db229c7135712",
-      "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-      "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
-      "publishedAt": "2027-01-01T14:05:55Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "6cddc39b96d68012",
-      "title": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain",
-      "publishedAt": "2027-01-01T13:46:44Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "Business",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "73752439da508361",
-      "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us",
-      "publishedAt": "2027-01-01T13:22:14Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "Business",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "c5d53c29c7f51afc",
-      "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-      "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite",
-      "publishedAt": "2027-01-01T12:52:59Z",
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "d67e7491607981fc",
@@ -312,7 +572,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "5a4cfc530c4774f0",
@@ -325,20 +585,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "740fa1b6f57a3617",
-      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-      "publishedAt": "2027-01-01T11:50:49Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "2a568c63fa6c6917",
@@ -351,33 +598,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "9b6dbcbb01f5d26d",
-      "title": "US raises tariffs on Canadian vehicles, auto parts",
-      "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
-      "publishedAt": "2027-01-01T08:37:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "ee61e8b37d4b62c7",
-      "title": "Trump revives anti-communist Cold War law",
-      "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581",
-      "publishedAt": "2027-01-01T06:10:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "02c73327eeb40935",
@@ -390,7 +611,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "7c520a030e804549",
@@ -403,33 +624,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "8a405a92eb3cf646",
-      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-      "publishedAt": "2027-01-01T05:22:10Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "7ecc4af3fe66f249",
-      "title": "The year ahead: What the world can expect in 2027",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-      "publishedAt": "2027-01-01T05:00:00Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "dfdce0165ba5a48d",
@@ -442,215 +637,7 @@
       "topic": "Science",
       "kind": "Agency release",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "7069a4938bbb31e7",
-      "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-      "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
-      "publishedAt": "2027-01-01T01:48:42Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "424e2ddcd19abdd8",
-      "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
-      "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
-      "publishedAt": "2027-01-01T01:37:12Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "87ac257d8d153ce4",
-      "title": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
-      "url": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best",
-      "publishedAt": "2027-01-01T00:51:15Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "b4ec04fd4373a8fd",
-      "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
-      "publishedAt": "2027-01-01T00:22:07Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "ed4f5c724e6fc5a8",
-      "title": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
-      "url": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest",
-      "publishedAt": "2027-01-01T00:11:59Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "dd76e39e00aab213",
-      "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
-      "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
-      "publishedAt": "2027-01-01T00:06:35Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "19b32f594e167e50",
-      "title": "NSA issues rare public warning on AI's threat to digital security",
-      "url": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
-      "publishedAt": "2026-12-31T23:55:39Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "Science",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "0c9cc02ff0751970",
-      "title": "News Wrap: Torrential rains cause flooding in California",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california",
-      "publishedAt": "2026-12-31T23:50:47Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "4b918336228b37bf",
-      "title": "Federal funding changes threaten groups fighting housing discrimination",
-      "url": "https://www.pbs.org/newshour/show/federal-funding-cuts-threaten-groups-fighting-housing-discrimination",
-      "publishedAt": "2026-12-31T23:45:29Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "ad0972f26ca8bde0",
-      "title": "The growing problem of fabricated scientific research",
-      "url": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
-      "publishedAt": "2026-12-31T23:40:11Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "Science",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "e656a85c9f6c986d",
-      "title": "Brown student finds healing in little paintings after campus shooting",
-      "url": "https://www.pbs.org/newshour/show/brown-student-finds-healing-in-little-paintings-after-campus-shooting",
-      "publishedAt": "2026-12-31T23:35:14Z",
-      "sourceId": "pbs",
-      "source": "PBS News",
-      "sourceUrl": "https://www.pbs.org/newshour/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "6317cb3f661d5258",
-      "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-      "publishedAt": "2026-12-31T23:16:36Z",
-      "sourceId": "npr",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/sections/news/",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "f18390d9a5fc5436",
-      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640",
-      "publishedAt": "2026-12-31T21:01:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "a4baf72e999485d6",
-      "title": "India's space start-ups struggle to lift off commercially",
-      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
-      "publishedAt": "2026-12-31T18:22:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "0acbb43313e90f77",
-      "title": "US: Trump signs aviation safety bill after deadly midair collision",
-      "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175",
-      "publishedAt": "2026-12-31T16:18:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "da50f175b77adbfe",
-      "title": "After US airstrikes, an uneasy calm in Havana",
-      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266",
-      "publishedAt": "2026-12-31T15:46:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "2bcdb2e1a291b60f",
@@ -663,33 +650,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "ab1a40b358359681",
-      "title": "Hungary: Man shoots dead 9-year-old Roma girl",
-      "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055",
-      "publishedAt": "2026-12-31T13:45:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "42930221f3359f58",
-      "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
-      "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254",
-      "publishedAt": "2026-12-31T12:27:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "96b1e60fa6838876",
@@ -702,7 +663,7 @@
       "topic": "Science",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "a66a299ef5bf6262",
@@ -715,7 +676,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "85f70d85e6ebe399",
@@ -728,7 +689,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "8fae97a2f64f62a7",
@@ -741,7 +702,7 @@
       "topic": "Business",
       "kind": "Agency release",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "65955d3ac3da4e14",
@@ -754,7 +715,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "4d3474d76ecd3786",
@@ -767,7 +728,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "2390e25b793eba87",
@@ -780,7 +741,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "3bbc8e24ac684060",
@@ -793,7 +754,7 @@
       "topic": "Business",
       "kind": "Agency release",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "3abe0535587c2f2d",
@@ -806,7 +767,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "d608a1ca2064c4a6",
@@ -819,7 +780,7 @@
       "topic": "Business",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "c5638179923d44b9",
@@ -832,7 +793,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "040f646a02cce595",
@@ -845,7 +806,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "9e3990607d18ac11",
@@ -858,7 +819,7 @@
       "topic": "Science",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     },
     {
       "id": "e59117f79d609551",
@@ -871,46 +832,7 @@
       "topic": "World",
       "kind": "Publisher report",
       "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "ee3baf9a74174c64",
-      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176",
-      "publishedAt": "2026-12-26T16:03:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "63c4ea98cf428c56",
-      "title": "How Europe's far-right parties compare to Germany's hardline AfD",
-      "url": "https://www.dw.com/en/how-europe-s-far-right-parties-compare-to-germany-s-hardline-afd/a-80272507",
-      "publishedAt": "2026-12-26T10:58:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
-    },
-    {
-      "id": "faf1a4c05ceb5309",
-      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
-      "publishedAt": "2026-12-25T18:28:00Z",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceUrl": "https://www.dw.com/en/top-stories/s-9097",
-      "topic": "World",
-      "kind": "Publisher report",
-      "access": "free",
-      "accessCheckedAt": "2027-01-01T18:12:12Z"
+      "accessCheckedAt": "2027-01-02T16:54:51Z"
     }
   ],
   "sources": [
@@ -921,12 +843,12 @@
       "kind": "Publisher report",
       "home": "https://www.npr.org/sections/news/",
       "feed": "https://feeds.npr.org/1001/rss.xml",
-      "checkedAt": "2027-01-01T18:12:12Z",
+      "checkedAt": "2027-01-02T16:54:51Z",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T18:12:12Z",
-      "count": 7,
-      "eligibleCount": 10,
-      "omittedAccessCount": 3
+      "lastSuccessAt": "2027-01-02T16:54:51Z",
+      "count": 8,
+      "eligibleCount": 8,
+      "omittedAccessCount": 0
     },
     {
       "id": "dw",
@@ -935,9 +857,9 @@
       "kind": "Publisher report",
       "home": "https://www.dw.com/en/top-stories/s-9097",
       "feed": "https://rss.dw.com/rdf/rss-en-all",
-      "checkedAt": "2027-01-01T18:12:12Z",
+      "checkedAt": "2027-01-02T16:54:51Z",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T18:12:12Z",
+      "lastSuccessAt": "2027-01-02T16:54:51Z",
       "count": 30,
       "eligibleCount": 30,
       "omittedAccessCount": 0
@@ -949,11 +871,11 @@
       "kind": "Publisher report",
       "home": "https://www.pbs.org/newshour/",
       "feed": "https://www.pbs.org/newshour/feeds/rss/headlines",
-      "checkedAt": "2027-01-01T18:12:12Z",
+      "checkedAt": "2027-01-02T16:54:51Z",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T18:12:12Z",
-      "count": 20,
-      "eligibleCount": 20,
+      "lastSuccessAt": "2027-01-02T16:54:51Z",
+      "count": 18,
+      "eligibleCount": 18,
       "omittedAccessCount": 0
     },
     {
@@ -963,11 +885,11 @@
       "kind": "Publisher report",
       "home": "https://www.aljazeera.com/",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "checkedAt": "2027-01-01T18:12:12Z",
+      "checkedAt": "2027-01-02T16:54:51Z",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T18:12:12Z",
-      "count": 10,
-      "eligibleCount": 10,
+      "lastSuccessAt": "2027-01-02T16:54:51Z",
+      "count": 5,
+      "eligibleCount": 5,
       "omittedAccessCount": 0
     },
     {
@@ -977,9 +899,9 @@
       "kind": "Agency release",
       "home": "https://www.nasa.gov/news/",
       "feed": "https://www.nasa.gov/news-release/feed/",
-      "checkedAt": "2027-01-01T18:12:12Z",
+      "checkedAt": "2027-01-02T16:54:51Z",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T18:12:12Z",
+      "lastSuccessAt": "2027-01-02T16:54:51Z",
       "count": 1,
       "eligibleCount": 1,
       "omittedAccessCount": 0
@@ -991,9 +913,9 @@
       "kind": "Agency release",
       "home": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
       "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "checkedAt": "2027-01-01T18:12:12Z",
+      "checkedAt": "2027-01-02T16:54:51Z",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T18:12:12Z",
+      "lastSuccessAt": "2027-01-02T16:54:51Z",
       "count": 2,
       "eligibleCount": 2,
       "omittedAccessCount": 0
